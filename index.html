@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Flashcard Generator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1><i class="fa-solid fa-book-open"></i> AI Flashcard Generator</h1>
+
+<div class="top">
+
+<input
+id="topic"
+type="text"
+placeholder="Enter Topic (Example: Machine Learning)"
+>
+
+<button id="generate">
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+Generate
+</button>
+
+</div>
+
+<div class="toolbar">
+
+<input
+id="search"
+placeholder="🔍 Search Flashcards"
+>
+
+<button id="darkMode">🌙 Dark Mode</button>
+
+<button id="downloadPDF">📄 PDF</button>
+
+<button id="exportCSV">📥 CSV</button>
+
+<button id="clearAll">🗑 Clear</button>
+
+</div>
+
+<div id="loader" class="loader">
+
+Generating Flashcards...
+
+</div>
+
+<h2 id="count">
+
+Flashcards : 0
+
+</h2>
+
+<div id="cards">
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
